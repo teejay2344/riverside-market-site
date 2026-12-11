@@ -3,3 +3,4 @@ header { background: #5a7d2b; color: #fff; padding: 24px; text-align: center; }
 main { max-width: 680px; margin: 0 auto; padding: 24px; }
 .hours { font-size: 18px; font-weight: bold; }
 footer { text-align: center; padding: 16px; font-size: 14px; }
+.banner { background: #f2c14e; padding: 8px 12px; border-radius: 6px; font-weight: bold; }
